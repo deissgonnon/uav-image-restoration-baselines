@@ -1,0 +1,53 @@
+degradation,method,image,psnr,ssim,ms
+fog,(degraded input),coffee,9.1915,0.5546,0.0
+fog,CLAHE,coffee,10.4499,0.6625,107.8497
+fog,Dark channel prior,coffee,24.3697,0.9164,22.3542
+fog,DCP + CLAHE,coffee,19.6778,0.7734,27.7328
+fog,(degraded input),chelsea,10.6336,0.6781,0.0
+fog,CLAHE,chelsea,11.6928,0.8323,3.8126
+fog,Dark channel prior,chelsea,21.0664,0.9522,16.9841
+fog,DCP + CLAHE,chelsea,19.0062,0.7993,15.0855
+fog,(degraded input),rocket,7.7798,0.5973,0.0
+fog,CLAHE,rocket,7.9329,0.6212,4.7116
+fog,Dark channel prior,rocket,12.8962,0.7945,15.8711
+fog,DCP + CLAHE,rocket,12.0992,0.6729,18.2225
+fog,(degraded input),motorcycle,9.4937,0.592,0.0
+fog,CLAHE,motorcycle,11.9047,0.7735,3.9001
+fog,Dark channel prior,motorcycle,19.1789,0.9362,15.4045
+fog,DCP + CLAHE,motorcycle,18.2338,0.8402,18.5517
+low_light,(degraded input),coffee,9.2752,0.2261,0.0
+low_light,Auto gamma,coffee,18.2524,0.3554,5.5594
+low_light,CLAHE,coffee,12.0191,0.4307,4.2698
+low_light,Retinex (MSR),coffee,10.8225,0.2761,509.8782
+low_light,Auto gamma + NL-means,coffee,18.6351,0.4684,364.7997
+low_light,(degraded input),chelsea,8.4846,0.1834,0.0
+low_light,Auto gamma,chelsea,20.3555,0.4059,3.3665
+low_light,CLAHE,chelsea,11.2561,0.3618,2.8432
+low_light,Retinex (MSR),chelsea,9.4697,0.2672,263.123
+low_light,Auto gamma + NL-means,chelsea,21.6849,0.633,239.4801
+low_light,(degraded input),rocket,12.218,0.1355,0.0
+low_light,Auto gamma,rocket,15.1506,0.1481,5.2156
+low_light,CLAHE,rocket,13.9169,0.3336,3.0977
+low_light,Retinex (MSR),rocket,7.841,0.083,377.4728
+low_light,Auto gamma + NL-means,rocket,15.2391,0.1634,426.7932
+low_light,(degraded input),motorcycle,8.8659,0.1876,0.0
+low_light,Auto gamma,motorcycle,18.929,0.5114,5.5337
+low_light,CLAHE,motorcycle,11.7429,0.4008,5.1523
+low_light,Retinex (MSR),motorcycle,11.3327,0.3962,492.7959
+low_light,Auto gamma + NL-means,motorcycle,19.1975,0.6329,455.1436
+noise,(degraded input),coffee,20.7551,0.315,0.0
+noise,Gaussian blur,coffee,27.8578,0.687,0.8221
+noise,Bilateral,coffee,28.8378,0.7106,13.4959
+noise,NL-means,coffee,27.0497,0.6986,283.7214
+noise,(degraded input),chelsea,20.23,0.3085,0.0
+noise,Gaussian blur,chelsea,29.1761,0.7287,0.5734
+noise,Bilateral,chelsea,28.981,0.7138,10.1005
+noise,NL-means,chelsea,28.2693,0.7228,223.5657
+noise,(degraded input),rocket,20.4416,0.2084,0.0
+noise,Gaussian blur,rocket,28.6711,0.6368,0.8182
+noise,Bilateral,rocket,29.5801,0.6616,9.9826
+noise,NL-means,rocket,28.387,0.8206,440.4537
+noise,(degraded input),motorcycle,20.4483,0.4754,0.0
+noise,Gaussian blur,motorcycle,26.103,0.7677,1.0646
+noise,Bilateral,motorcycle,27.4641,0.7817,8.4744
+noise,NL-means,motorcycle,25.1659,0.7841,463.5615
